@@ -1,0 +1,2 @@
+# Secure Python directory from direct web access
+Deny from all

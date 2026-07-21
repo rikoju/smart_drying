@@ -1,0 +1,29 @@
+============================================================
+STARTING RANDOM FOREST TRAINING PIPELINE
+============================================================
+2026-07-16 20:38:59
+[INFO] Reading fusion data from database...
+[ OK ] Successfully retrieved 1001 rows from database.
+[INFO] Building labels (looking ahead 30 mins)...
+[INFO] Building time-series dataset with sliding window...
+[INFO] Loading and validating dataset...
+[INFO] Splitting dataset into train and test sets...
+[INFO] Training Random Forest Classifier...
+[INFO] Initializing Random Forest Classifier with RandomizedSearchCV...
+[INFO] Fitting model on training set (Searching best hyperparameters)...
+[ OK ] Best hyperparameters found: {'n_estimators': 100, 'min_samples_split': 10, 'min_samples_leaf': 4, 'max_depth': 30, 'class_weight': 'balanced_subsample'}
+[ OK ] Model fitting complete in 27.0543 seconds.
+[INFO] Accuracy  : 0.7400
+[INFO] Precision : 0.2353
+[INFO] Recall    : 0.0930
+[INFO] F1-Score  : 0.1333
+[INFO] Saving model to C:\riko\smart_drying\rule_base\python\ml\model\rf_model.joblib...
+[ OK ] Model saved successfully.
+[ OK ] Metadata saved to C:\riko\smart_drying\rule_base\python\ml\model\model_metadata.json
+[INFO] Classification report saved.
+[INFO] Feature importances CSV saved.
+[INFO] Feature importances PNG plot saved.
+[INFO] Confusion matrix PNG plot saved.
+============================================================
+TRAINING COMPLETED SUCCESSFULLY
+============================================================

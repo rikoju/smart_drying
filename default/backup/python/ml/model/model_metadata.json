@@ -1,0 +1,81 @@
+{
+    "training_timestamp": "2026-07-16T20:39:27.761669",
+    "hyperparameters": {
+        "n_estimators": 200,
+        "criterion": "gini",
+        "bootstrap": true,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "random_state": 42,
+        "oob_score": false
+    },
+    "metrics": {
+        "accuracy": 0.74,
+        "precision": 0.23529411764705882,
+        "recall": 0.09302325581395349,
+        "f1_score": 0.13333333333333333,
+        "oob_score": 0.0,
+        "confusion_matrix": [
+            [
+                144,
+                13
+            ],
+            [
+                39,
+                4
+            ]
+        ]
+    },
+    "features": [
+        "temperature_t",
+        "humidity_t",
+        "pressure_t",
+        "ldradc_t",
+        "delta_pressure_t",
+        "bmkg_temperature_t",
+        "bmkg_humidity_t",
+        "bmkg_wind_speed_t",
+        "bmkg_wind_direction_t",
+        "bmkg_cloud_cover_t",
+        "bmkg_visibility_t",
+        "bmkg_precipitation_t",
+        "temperature_t_15",
+        "humidity_t_15",
+        "pressure_t_15",
+        "ldradc_t_15",
+        "delta_pressure_t_15",
+        "bmkg_temperature_t_15",
+        "bmkg_humidity_t_15",
+        "bmkg_wind_speed_t_15",
+        "bmkg_wind_direction_t_15",
+        "bmkg_cloud_cover_t_15",
+        "bmkg_visibility_t_15",
+        "bmkg_precipitation_t_15",
+        "temperature_t_30",
+        "humidity_t_30",
+        "pressure_t_30",
+        "ldradc_t_30",
+        "delta_pressure_t_30",
+        "bmkg_temperature_t_30",
+        "bmkg_humidity_t_30",
+        "bmkg_wind_speed_t_30",
+        "bmkg_wind_direction_t_30",
+        "bmkg_cloud_cover_t_30",
+        "bmkg_visibility_t_30",
+        "bmkg_precipitation_t_30",
+        "temperature_t_45",
+        "humidity_t_45",
+        "pressure_t_45",
+        "ldradc_t_45",
+        "delta_pressure_t_45",
+        "bmkg_temperature_t_45",
+        "bmkg_humidity_t_45",
+        "bmkg_wind_speed_t_45",
+        "bmkg_wind_direction_t_45",
+        "bmkg_cloud_cover_t_45",
+        "bmkg_visibility_t_45",
+        "bmkg_precipitation_t_45"
+    ],
+    "train_samples": 796,
+    "test_samples": 200
+}
